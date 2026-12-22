@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191817">
+  <title>Влиятель IDLE — редактор VLIYATEL:ERP</title>
+  <link rel="stylesheet" href="site.css">
+  <script defer src="editor.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="./index.html" aria-label="ОНЭ — главная"><span class="brand-mark" aria-hidden="true"></span>ОНЭ</a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="./index.html">Главная</a>
+      <a aria-current="page" href="./editor.html">Редактор</a>
+      <a href="./index.html#team">Команда</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap editor-page">
+  <div class="kicker">VLIYATEL:ERP</div>
+  <h1 class="section-title">Влиятель IDLE</h1>
+  <p class="page-intro">Напиши код, введи данные для программы и нажми «Запустить». На компьютере для запуска можно использовать Ctrl+Enter.</p>
+  <div class="editor" aria-label="Редактор языка VLIYATEL:ERP">
+    <div class="editor-tools">
+      <label for="example">Пример</label>
+      <select id="example">
+        <option value="number">Больше пяти?</option>
+        <option value="hello">Привет, мир!</option>
+        <option value="math">Простой расчёт</option>
+        <option value="loop">Цикл от 1 до 5</option>
+        <option value="nikolai">Задание Николая</option>
+      </select>
+      <button type="button" id="run-code">Запустить</button>
+      <button type="button" class="secondary" id="new-code">Новый</button>
+    </div>
+    <div class="editor-body">
+      <div class="editor-pane">
+        <label class="editor-label" for="source-code">Код программы</label>
+        <div class="code-frame">
+          <pre id="highlight-code" aria-hidden="true"></pre>
+          <textarea class="editor-code" id="source-code" wrap="off" spellcheck="false" autocapitalize="off" autocomplete="off" maxlength="12000"></textarea>
+        </div>
+      </div>
+      <div class="editor-pane">
+        <span class="editor-label" id="console-label">Консоль</span>
+        <pre class="terminal" id="console-output" role="status" aria-labelledby="console-label">Нажми «Запустить».</pre>
+      </div>
+    </div>
+    <div class="editor-input">
+      <label for="program-input">Данные для ввода <span>по одному значению на строку</span></label>
+      <textarea id="program-input" rows="2" maxlength="3000" spellcheck="false">7</textarea>
+    </div>
+  </div>
+  <noscript><p>Чтобы запускать код, включи JavaScript в браузере.</p></noscript>
+  <section class="syntax-help" aria-labelledby="syntax-title">
+    <h2 id="syntax-title">Синтаксис VLIYATEL:ERP</h2>
+    <dl>
+      <div><dt>Начало и конец</dt><dd><code>-one 0ge comm.</code> и <code>black toilet-f</code></dd></div>
+      <div><dt>Вывод и ввод</dt><dd><code>pisun[(Привет!)]</code> и <code>имя = jopa[(Как тебя зовут? )]</code></dd></div>
+      <div><dt>Переменные и числа</dt><dd><code>итог = 2 + 3 * 4</code>, <code>mocha[…]</code> для целых, <code>luckyblock[…]</code> для дробных</dd></div>
+      <div><dt>Условия</dt><dd><code>dicko [ число &gt; 5 ] bobi- {</code>, <code>} -govnoFN</code>. Равенство пишется <code>=====</code>.</dd></div>
+      <div><dt>Циклы</dt><dd><code>krutilka [ шаг vnutri schitalka[1, 6] ] bobi- {</code> и <code>poka-poka [ условие ] bobi- {</code></dd></div>
+    </dl>
+    <p>В браузере доступны переменные, арифметика, условия, циклы, ввод, вывод и часть встроенных команд языка.</p>
+  </section>
+</main>
+<footer class="footer"><div class="wrap"><a class="brand" href="./index.html">ОНЭ</a><a href="./index.html">На главную</a></div></footer>
+</body>
+</html>

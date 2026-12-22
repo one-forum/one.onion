@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191817">
+  <meta name="description" content="ОНЭ — открытая лаборатория. Попробуй язык VLIYATEL:ERP в редакторе «Влиятель IDLE».">
+  <title>ОНЭ — у кода есть характер</title>
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="./index.html" aria-label="ОНЭ — главная"><span class="brand-mark" aria-hidden="true"></span>ОНЭ</a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a aria-current="page" href="./index.html">Главная</a>
+      <a href="./editor.html">Редактор</a>
+      <a href="#team">Команда</a>
+    </nav>
+    <button class="secret" type="button" data-note><b aria-hidden="true">✦</b> Загадочный Николай</button>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-art" aria-hidden="true"><img src="archive.jpg" alt="" width="1672" height="941" fetchpriority="high"></div>
+    <div class="hero-shade"></div>
+    <div class="wrap hero-content">
+      <div class="kicker">Открытая лаборатория ОНЭ</div>
+      <h1 id="hero-title">У кода есть<br><i>характер.</i></h1>
+      <p>Мы разрабатываем VLIYATEL:ERP — язык программирования ОНЭ. Попробуй его в браузере: измени пример, запусти и посмотри, что выведет твоя программа.</p>
+      <a class="button primary" href="./editor.html">Открыть Влиятель IDLE</a>
+    </div>
+  </section>
+  <section class="paper" id="project" aria-labelledby="project-title">
+    <div class="wrap">
+      <div class="kicker">Проект ОНЭ</div>
+      <h2 class="section-title" id="project-title">VLIYATEL:ERP</h2>
+      <div class="project">
+        <strong>Первая программа</strong>
+        <p>Она спрашивает число и решает, что вывести. Введи 8, затем 3 и сравни результаты.</p>
+        <a class="button" href="./editor.html">Попробовать</a>
+      </div>
+    </div>
+  </section>
+  <section class="team" id="team" aria-labelledby="team-title">
+    <div class="wrap team-card">
+      <figure class="team-portrait">
+        <img src="vlad.jpg" alt="Владислав" width="1031" height="1206" loading="lazy" decoding="async">
+      </figure>
+      <div>
+        <h2 class="kicker" id="team-title">Владислав об ОНЭ</h2>
+        <blockquote>«Мне нравится, что в ОНЭ можно придумать что-то своё и дать друзьям попробовать. С нашим языком это видно сразу: меняешь одну строку, запускаешь и смотришь, что вышло».</blockquote>
+        <p class="team-name">Владислав <span>· текст на согласование</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap"><a class="brand" href="./index.html">ОНЭ</a><a href="#project">О проекте</a></div></footer>
+<dialog id="note" class="archive-note" aria-labelledby="note-title">
+  <div class="note-clip" aria-hidden="true"></div>
+  <div class="kicker">Из кабинета Николая</div>
+  <h2 id="note-title">Тест на внимательность</h2>
+  <p>Я оставил программу, которая говорит «Больше пяти!» даже для пятёрки. Исправь один знак и проверь на 5 и на 6.</p>
+  <p class="note-signature">Николай</p>
+  <div class="note-actions">
+    <a class="button" href="./editor.html#nikolai">Открыть задание</a>
+    <form method="dialog"><button class="button" type="submit" autofocus>Закрыть</button></form>
+  </div>
+</dialog>
+</body>
+</html>
